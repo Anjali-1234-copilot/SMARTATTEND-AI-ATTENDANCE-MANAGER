@@ -1,0 +1,29 @@
+# SmartAttend - Python Dependencies
+# AI-Powered Attendance Management System
+
+# Core Dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Computer Vision & Face Recognition
+opencv-contrib-python>=4.8.0
+opencv-python>=4.8.0
+mtcnn>=0.1.1
+deepface>=0.0.79
+
+# Image Processing
+pillow>=10.0.0
+
+# Text-to-Speech
+pyttsx3>=2.90
+
+# Excel Export
+openpyxl>=3.1.0
+
+# Utilities
+python-dateutil>=2.8.2
+scipy>=1.11.0
+
+# Optional: For better performance
+# tensorflow>=2.13.0  # Uncomment if you want GPU acceleration
+# torch>=2.0.0        # Alternative to TensorFlow
